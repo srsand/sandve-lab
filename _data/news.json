@@ -1,12 +1,16 @@
 {
   "items": [
     {
+      "date": "December 2026",
+      "content": "- Just got back from a fantastic workshop on Mucor fungi transformation hosted by the Rybak-lab at St. Judes, Memphis. Thanks a lot to Anna Selmecki too, who coined the ide of this fantastic retreat. And finally, thanks to NOCC (UMN andn NMBU) for funding this exciting networking event."
+    },
+    {
       "date": "November 2026",
-      "content": "- Congratulations to Felix Nohr from the Fjellheim group, who defended his thesis “Genome evolution in temperate grasses” with flying colours! Grateful to have been able to contribute in a small way as a co-supervisor.\n\n"
+      "content": "\n- Congratulations to Felix Nohr from the Fjellheim group, who defended his thesis “Genome evolution in temperate grasses” with flying colours! Grateful to have been able to contribute in a small way as a co-supervisor."
     },
     {
       "date": "October 2026",
-      "content": "- New paper published in **New Phytologist**: *Ten rules for identifying horizontal gene transfers in deep plant phylogenies***.** Thanks to Siri Fjellheim at IPV/NMBU ([https://fjellheimresearchgroup.blog/](https://fjellheimresearchgroup.blog/)) for taking initiative and leading this work. Read the paper here: [http://doi.org/10.1111/nph.71680](http://doi.org/10.1111/nph.71680)\n\n  \n- Excited to get our manuscript \"*Large-scale eQTL analyses in Atlantic salmon reveal persistent dosage compensation 100 million years after genome duplication*\" accepted in **Science Advances!** Thanks to Celian and Marie Saitous group for leading this work. Will update with url soon, but until then you can read the preprint here: [https://www.biorxiv.org/content/10.64898/2025.12.15.694296v1](https://www.biorxiv.org/content/10.64898/2025.12.15.694296v1)\n\n  \n- I had a wonderful time as an opponent for Xindi Huang's PhD thesis at the University of Helsinki. Thanks to Xindi, Craig Primmer and JP Verta for being great hosts and teaching me that I do actually do look decent in a black suit.\n\n![](/images/uploaded/86698f23-8ad5-4887-ae8d-5f141a2d52bc.png)\n\n\n\n- Thanks to the AquaFAANG team, led by Sigbjørn Lien (NMBU) and Dan Macqueen (Roslin) for leading this massive effort to map out the genome regulatory landscape of the duplicated salmonid genomes through development. Many years of hard work and >700 functional genomics assays later the work was crowned with a nice **Nature Ecology and Evolution** paper: [https://www.nature.com/articles/s41559-026-03171-6](https://www.nature.com/articles/s41559-026-03171-6)\n\n"
+      "content": "- New paper published in **New Phytologist**: *Ten rules for identifying horizontal gene transfers in deep plant phylogenies***.** Thanks to Siri Fjellheim at IPV/NMBU ([https://fjellheimresearchgroup.blog/](https://fjellheimresearchgroup.blog/)) for taking initiative and leading this work. Read the paper here: [http://doi.org/10.1111/nph.71680](http://doi.org/10.1111/nph.71680)\n\n- Excited to get our manuscript \"*Large-scale eQTL analyses in Atlantic salmon reveal persistent dosage compensation 100 million years after genome duplication*\" accepted in **Science Advances!** Thanks to Celian and Marie Saitous group for leading this work. [https://www.science.org/doi/10.1126/sciadv.aee6574](https://www.science.org/doi/10.1126/sciadv.aee6574)\n\n- I had a wonderful time as an opponent for Xindi Huang's PhD thesis at the University of Helsinki. Thanks to Xindi, Craig Primmer and JP Verta for being great hosts and teaching me that I do actually do look decent in a black suit.\n\n![](/images/uploaded/86698f23-8ad5-4887-ae8d-5f141a2d52bc.png)\n\n- Thanks to the AquaFAANG team, led by Sigbjørn Lien (NMBU) and Dan Macqueen (Roslin) for leading this massive effort to map out the genome regulatory landscape of the duplicated salmonid genomes through development. Many years of hard work and &gt;700 functional genomics assays later the work was crowned with a nice **Nature Ecology and Evolution** paper: [https://www.nature.com/articles/s41559-026-03171-6](https://www.nature.com/articles/s41559-026-03171-6)"
     },
     {
       "date": "September 2026",
@@ -215,7 +219,6 @@
     {
       "date": "October 2020",
       "content": "Happy to have been part of this exciting **[new paper in PLOS Genetics](https://journals.plos.org/plosgenetics/article/comments?id=10.1371/journal.pgen.1009097)**, led by Shona Wood and Alex West at UiT. *What happens to the circadian clock genes after a genome duplication?*"
-    },
-    {}
+    }
   ]
 }
