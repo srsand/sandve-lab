@@ -1,7 +1,44 @@
 {
-  "last_updated": "2026-12-07",
-  "count": 86,
+  "last_updated": "2026-12-15",
+  "count": 89,
   "items": [
+    {
+      "identifier": "01a255b3cd5e-6ff4c809-0b36-4b21-8231-0bb3df77de0e",
+      "title": "Evolution of trans-regulatory architecture and gene expression dosage compensation after genome duplication",
+      "authors": [
+        "Célian Diblasi",
+        "Domniki Manousi",
+        "David Hazlerigg",
+        "Jonas Paulsen",
+        "Fabiana Patalano",
+        "Tomasz Podgorniak",
+        "Lars Grønvold",
+        "Nicola Barson",
+        "Simen Rød Sandve",
+        "Marie Saitou"
+      ],
+      "year": "2026",
+      "journal": "Science Advances",
+      "volume": "12",
+      "issue": "48",
+      "doi": "https://doi.org/10.1126/sciadv.aee6574",
+      "type": "AcademicArticle"
+    },
+    {
+      "identifier": "01a1f33eee75-b21a43e9-c5b8-45ad-8d3a-3f5fa6c99282",
+      "title": "Ten rules for identifying horizontal gene transfers in deep plant phylogenies",
+      "authors": [
+        "Siri Fjellheim",
+        "Lara Pereira",
+        "Simen Rød Sandve"
+      ],
+      "year": "2026",
+      "journal": "New Phytologist",
+      "volume": "253",
+      "issue": "1",
+      "doi": "https://doi.org/10.1111/nph.71680",
+      "type": "AcademicArticle"
+    },
     {
       "identifier": "01a15329e93c-1d1c0154-bc9d-44fe-b0dc-dc529d146a09",
       "title": "Developmental contexts of gene-regulatory evolution following whole genome duplication in salmonids",
@@ -46,6 +83,27 @@
       "type": "AcademicArticle"
     },
     {
+      "identifier": "019f4b4cdd8f-dae4855d-dc65-4f79-aa18-521815beac77",
+      "title": "Cold Origins Limit the Establishment of Northern Temperate Plants in the Southern Hemisphere",
+      "authors": [
+        "William H Brightly",
+        "Siri Fjellheim",
+        "Thomas Lux",
+        "Mark D Mullinger",
+        "Colin P Osborne",
+        "Jill C Preston",
+        "Simen Rød Sandve",
+        "Maria S Vorontsova",
+        "Luke T Dunning"
+      ],
+      "year": "2026",
+      "journal": "Systematic Biology",
+      "volume": "",
+      "issue": "",
+      "doi": "https://doi.org/10.1093/sysbio/syag036",
+      "type": "AcademicArticle"
+    },
+    {
       "identifier": "019f4b48e921-2589ab10-71b2-4fcc-ac49-7554e9bbd493",
       "title": "Population Genetic Study of vitellogenin in Honey Bees (Apis mellifera) With European Ancestry Identifies Two Ancestral Genetic Backgrounds",
       "authors": [
@@ -73,13 +131,13 @@
         "Fischer, Dominik",
         "Ave Tooming-Klunderud",
         "Morten Skage",
-        "Árnyasi, Mariann",
+        "Mariann Arnyasi",
         "Simen Rød Sandve",
         "Kjetill Sigurd Jakobsen"
       ],
       "year": "2026",
       "journal": "Genome Biology",
-      "volume": "",
+      "volume": "27",
       "issue": "",
       "doi": "https://doi.org/10.1186/s13059-026-04175-y",
       "type": "AcademicArticle"
